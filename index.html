@@ -17,9 +17,13 @@
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topbar">
-  <span class="logo">JG</span>
+  <span class="logo">
+    <a href="#topo" aria-label="Voltar ao topo">
+      <img src="/fotos/gabis-foto.jpeg" class="simboloGabis">
+    </a>
+  </span>
   <nav class="topnav" aria-label="Navegação principal">
-    <a href="#sobre">Sobre</a>
+    <a href="#sobre">Sobre Mim</a>
     <a href="#experiencia">Experiência</a>
     <a href="#habilidades">Habilidades</a>
     <a href="#projetos">Projetos</a>
@@ -29,7 +33,6 @@
 
 <main id="conteudo">
 
-  <!-- HERO -->
   <section class="hero" id="topo">
     <div class="hero-inner">
       <div class="hero-text">
@@ -44,7 +47,7 @@
 
       <div class="hero-photo">
         <div class="blob-frame">
-          <img src="foto-joao.jpg" alt="Foto de João Gabriel Cordeiro"
+          <img src="/fotos/gabis-foto.jpeg" alt="Foto de João Gabriel Cordeiro"
                onerror="this.style.display='none'; this.parentElement.classList.add('no-photo');">
           <span class="photo-fallback" aria-hidden="true">JG</span>
         </div>
@@ -61,7 +64,8 @@
 
   <section class="section" id="sobre">
     <div class="section-inner narrow">
-      <p class="eyebrow">Sobre</p>
+      <p class="eyebrow">Sobre Mim</p>
+            <h2>Minha História</h2>
       <p class="about-text">
         Comecei como assistente comercial na Unirede e, de lá pra cá, virei SDR na Selbetti Tecnologia
         até chegar onde estou hoje: BDR na Appmax. No meio desse caminho aprendi que vender bem
@@ -74,14 +78,14 @@
     </div>
   </section>
 
-  <!-- EXPERIÊNCIA -->
+
   <section class="section alt" id="experiencia">
     <div class="section-inner">
       <p class="eyebrow">Trajetória</p>
       <h2>Experiência</h2>
 
       <ol class="timeline">
-        <li class="timeline-item">
+        <li class="timeline-item current">
           <span class="timeline-dot" aria-hidden="true"></span>
           <div class="timeline-content">
             <p class="timeline-role">BDR <span class="badge">atual</span></p>
@@ -97,7 +101,7 @@
             <p class="timeline-desc">Prospecção ativa e receptiva no dia a dia, qualificação de leads e as primeiras cadências estruturadas, foi aqui que a rotina de outbound virou hábito.</p>
           </div>
         </li>
-        <li class="timeline-item current">
+        <li class="timeline-item">
           <span class="timeline-dot" aria-hidden="true"></span>
            <div class="timeline-content">
             <p class="timeline-role">Assistente Comercial</p>
@@ -146,23 +150,27 @@
       <h2>Cadência de prospecção</h2>
       <p class="cadence-lead">Não é sobre insistir, é sobre aparecer no momento certo, pelo canal certo.</p>
 
-      <div class="cadence-diagram" role="img" aria-label="Ciclo de cadência: e-mail, depois telefone, depois LinkedIn, repetindo em loop">
-        <div class="cadence-node" data-step="1">
-          <span class="cadence-icon">✉</span>
-          <span class="cadence-label">E-mail</span>
-        </div>
-        <div class="cadence-node" data-step="2">
-          <span class="cadence-icon">☎</span>
-          <span class="cadence-label">Telefone</span>
-        </div>
-        <div class="cadence-node" data-step="3">
-          <span class="cadence-icon">in</span>
-          <span class="cadence-label">LinkedIn</span>
-        </div>
-        <svg class="cadence-path" viewBox="0 0 600 160" preserveAspectRatio="none" aria-hidden="true">
-          <path class="cadence-path-line" d="M60,80 C160,10 220,150 300,80 C380,10 440,150 540,80" />
-        </svg>
-      </div>
+<div class="cadence-diagram" role="img" aria-label="Ciclo de cadência: e-mail, depois telefone, depois LinkedIn, depois WhatsApp, repetindo em loop">
+  <div class="cadence-node" data-step="1">
+    <span class="cadence-icon">✉</span>
+    <span class="cadence-label">E-mail</span>
+  </div>
+  <div class="cadence-node" data-step="2">
+    <span class="cadence-icon">☎</span>
+    <span class="cadence-label">Telefone</span>
+  </div>
+  <div class="cadence-node" data-step="3">
+    <span class="cadence-icon">in</span>
+    <span class="cadence-label">LinkedIn</span>
+  </div>
+  <div class="cadence-node" data-step="4">
+    <span class="cadence-icon">wa</span>
+    <span class="cadence-label">WhatsApp</span>
+  </div>
+  <svg class="cadence-path" viewBox="0 0 600 160" preserveAspectRatio="none" aria-hidden="true">
+    <path class="cadence-path-line" d="M40,80 C110,10 150,150 220,80 C290,10 330,150 400,80 C470,10 510,150 580,80" />
+  </svg>
+</div>
     </div>
   </section>
 
@@ -193,7 +201,7 @@
         <article class="project-card">
           <p class="project-tag">Curso</p>
           <h3>Liderança Pessoal</h3>
-          <p>Desenvolvimento de autogestão — organização, foco e consistência na rotina de prospecção.</p>
+          <p>Desenvolvimento de autogestão, organização, foco e consistência na rotina de prospecção.</p>
         </article>
       </div>
     </div>
@@ -203,10 +211,10 @@
     <div class="section-inner narrow">
       <p class="eyebrow">Bora conversar?</p>
       <h2>Se o seu time precisa encher o funil com as pessoas certas, me chama.</h2>
-      <p class="contact-lead">Aberto a novas oportunidades como BDR/SDR. Respondo rápido — e-mail ou LinkedIn, você escolhe.</p>
+      <p class="contact-lead">Aberto a novas oportunidades. Respondo rápido, e-mail ou LinkedIn, você escolhe.</p>
 
       <div class="contact-actions">
-        <a href="mailto:ojoaogabriel199@gmail.com" class="btn btn-primary">ojoaogabriel199@gmail.com</a>
+        <a href="mailto:ojoaogabriel199@gmail.com" class="btn btn-primary" target="_blank" rel="noopener noreferrer">ojoaogabriel199@gmail.com</a>
         <a href="https://www.linkedin.com/in/jo%C3%A3o-gabriel-oliveira-cordeiro/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn ↗</a>
       </div>
     </div>

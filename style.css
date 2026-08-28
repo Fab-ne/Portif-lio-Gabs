@@ -1,6 +1,3 @@
-/* ============================================
-   TOKENS
-   ============================================ */
 :root {
   --bg: #0a0e17;
   --bg-elevated: #10151f;
@@ -26,9 +23,7 @@
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* ============================================
-   RESET
-   ============================================ */
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 
@@ -90,9 +85,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   left: 0;
 }
 
-/* ============================================
-   LAYOUT HELPERS
-   ============================================ */
+
 .section {
   padding: clamp(64px, 10vw, 120px) clamp(20px, 5vw, 48px);
 }
@@ -130,9 +123,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 .dim { color: var(--text-dim); }
 
-/* ============================================
-   BUTTONS
-   ============================================ */
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -158,9 +149,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .btn-ghost:hover { border-color: var(--blue-soft); transform: translateY(-2px); }
 
-/* ============================================
-   TOPBAR
-   ============================================ */
+
 .topbar {
   position: sticky;
   top: 0;
@@ -204,9 +193,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .topnav a:not(.nav-cta) { display: none; }
 }
 
-/* ============================================
-   HERO
-   ============================================ */
+
 .hero {
   position: relative;
   padding: clamp(48px, 8vw, 90px) clamp(20px, 5vw, 48px) clamp(80px, 10vw, 120px);
@@ -335,9 +322,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .blob-frame { width: 160px; }
 }
 
-/* ============================================
-   SOBRE
-   ============================================ */
+
 .about-text {
   color: var(--text-muted);
   font-size: 1.08rem;
@@ -345,9 +330,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .about-text:last-child { margin-bottom: 0; }
 
-/* ============================================
-   TIMELINE
-   ============================================ */
+
 .timeline {
   position: relative;
   padding-left: 28px;
@@ -415,9 +398,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   max-width: 58ch;
 }
 
-/* ============================================
-   HABILIDADES
-   ============================================ */
+
 .skills-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -462,9 +443,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .skills-grid { grid-template-columns: 1fr; gap: 32px; }
 }
 
-/* ============================================
-   CADÊNCIA
-   ============================================ */
+
 .cadence-lead {
   color: var(--text-muted);
   font-size: 1.1rem;
@@ -522,12 +501,16 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font-family: var(--font-mono);
 }
 
+.cadence-node[data-step="4"] .cadence-icon {
+  margin-top: 106px;
+}
+
 .cadence-node[data-step="3"] .cadence-icon {
-  margin-top: 46px;
+  margin-top: 120px;
 }
 
 .cadence-node[data-step="2"] .cadence-icon{
-    margin-top: 70px;
+    margin-top: 95px;
 }
 
 
@@ -545,9 +528,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .cadence-path { display: none; }
 }
 
-/* ============================================
-   PROJETOS
-   ============================================ */
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -589,9 +570,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .projects-grid { grid-template-columns: 1fr; }
 }
 
-/* ============================================
-   CONTATO
-   ============================================ */
+
 .contact {
   text-align: left;
   position: relative;
@@ -624,9 +603,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   gap: 14px;
 }
 
-/* ============================================
-   FOOTER
-   ============================================ */
+
 .site-footer {
   display: flex;
   justify-content: space-between;
@@ -640,9 +617,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .site-footer { flex-direction: column; gap: 6px; }
 }
 
-/* ============================================
-   SCROLL REVEAL
-   ============================================ */
+
 .reveal {
   opacity: 0;
   transform: translateY(18px);
@@ -651,4 +626,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+.simboloGabis {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
 }
