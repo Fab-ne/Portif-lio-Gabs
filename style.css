@@ -262,6 +262,25 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   justify-content: center;
 }
 
+.blob-frame2 {
+  position: relative;
+  width: clamp(210px, 26vw, 300px);
+  aspect-ratio: 1;
+  aspect-ratio: 3 / 4;
+  border-radius: 42% 58% 58% 42% / 12% 10% 15% 18%;  overflow: hidden;
+  background: linear-gradient(155deg, var(--bg-elevated-2), var(--bg));
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blob-frame2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .blob-frame img {
   width: 100%;
   height: 100%;
@@ -633,4 +652,27 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   height: 40px;
   border-radius: 50%;
   object-fit: cover;
+}
+
+.about-wrapper {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: clamp(32px, 6vw, 64px);
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-photo {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 780px) {
+  .about-wrapper {
+    flex-direction: column;
+    text-align: left;
+  }
 }
